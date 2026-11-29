@@ -1,75 +1,68 @@
-<h1 align="center">Hi 👋, I'm Muhammad Uzair Abbasi</h1>
-<h3 align="center">Full-Stack Developer | CS Graduate @ FAST-NUCES | AI & EdTech Enthusiast</h3>
+<h1 align="center">Muhammad Uzair Abbasi</h1>
+<p align="center"><b>Full-Stack Developer</b> · TypeScript · React / Next.js · Node.js / NestJS · PostgreSQL</p>
 
 <p align="center">
-  <a href="mailto:muhammaduzair25k@gmail.com">📧 Email</a> •
-  <a href="https://www.linkedin.com/in/muhammad-uzair-abbasi-00054523a">🔗 LinkedIn</a> •
-  <a href="https://github.com/MuhammadUzairAbbasi">💻 GitHub</a>
+  <a href="mailto:muhammaduzair25k@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/muhammad-uzair-abbasi-00054523a">LinkedIn</a> ·
+  <a href="https://github.com/MuhammadUzairAbbasi?tab=repositories">All projects</a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+I build full-stack web products end to end — from multi-tenant backends and background job systems to the dashboards people use every day. CS graduate from **FAST-NUCES Karachi**, currently a Full-Stack Developer at **MarkyTech**, previously interned at **Folio3** and **DevelopersHub Corporation**.
 
-I'm a Computer Science graduate from FAST-NUCES, Karachi, with hands-on industry experience as a Full-Stack Developer through internships at **Folio3** and **DevelopersHub Corporation**.
-
-I specialize in building responsive, secure, and scalable web applications using the **MERN stack**, and I’m passionate about clean code, performance, and intuitive UI/UX. I’ve worked across domains like **e-commerce**, **edtech**, and **AI in healthcare**, and have deployed production-ready apps using modern cloud tools.
+**Currently:** building a WhatsApp messaging gateway that lets schools on a school-management SaaS message parents from their own number.
 
 ---
 
-### 🚀 Featured Projects
+## Featured projects
 
-- **🟢 Chatty – Real-Time Chat App**  
-  Real-time chat app using React (TypeScript), Node.js, MongoDB, and Socket.IO. Features include JWT auth, image sharing, and user profiles. Zustand and DaisyUI used for frontend; backend deployed via Railway.
+### WhatsApp QR Gateway · [Code](https://github.com/MuhammadUzairAbbasi/whatsapp-gateway)
+Multi-tenant service that lets each school link its own WhatsApp number by scanning a QR code, then sends messages through a REST API — no paid WhatsApp Business API.
+- Encrypted (AES-256-GCM) sessions in Postgres that survive restarts; per-school BullMQ queues with rate limiting and a daily cap to avoid bans
+- Duplicate-safe sending, signed webhooks with event replay, and a watchdog that self-heals drifted state
+- 56 automated tests (unit + integration on real Postgres/Redis), Dockerized
 
-- **📚 Career Recommendation System**  
-  Personalized recommendation system using Gemini API. Suggests suitable career paths and learning content based on user skills and interests. Built with React.js, Node.js, and MongoDB.
+`TypeScript` `Fastify` `Baileys` `Prisma` `PostgreSQL` `Redis` `BullMQ` `Docker` `Vitest`
 
-- **🫁 Lung Cancer Detection (FYP)**  
-  AI-based diagnostic tool using CNNs and Vision Transformers to detect lung cancer in CT scan images.
+### School Management SaaS (co-built) · [Code](https://github.com/k235511-collab/SMS)
+Multi-tenant school platform: students, attendance, exams, timetable, finance and parent communication across multiple campuses.
+- Built the WhatsApp integration: QR linking flow in the UI, bulk sending, signed webhook receiver and delivery tracking (Queued → Sent → Delivered → Read)
+- Found and fixed a tenant-isolation bug that silently blocked the nightly fee/overdue jobs
 
-- **🎓 Xademy – Academic LMS**  
-  Award-winning academic LMS (Database Project) with media delivery, progress tracking, and student dashboards. Built using React, Node, MongoDB, Zustand.
+`Next.js 15` `NestJS` `Prisma` `PostgreSQL` `Tailwind` `shadcn/ui`
 
-- **🛒 E-Commerce Web App**  
-  Full-featured store with product listings, filters, cart, authentication, and admin panel. Built with MERN stack, Zustand, and JWT, deployed on Vercel.
+### Chatty — Real-Time Chat · [Code](https://github.com/MuhammadUzairAbbasi/Chatty-App) · [Live](https://webchat-app-mauve.vercel.app)
+Real-time messaging with online presence, image sharing and profiles.
 
-- **🎓 LMS – Internship Project @ Folio3**  
-  Helped build a Learning Management System with media support (Cloudinary) and payment integration (Stripe).
+`React` `TypeScript` `Node.js` `Socket.IO` `MongoDB` `JWT` `Cloudinary`
 
----
+### E-Learning Platform — Folio3 internship · [Code](https://github.com/MuhammadUzairAbbasi/E-Learning-Platform) · [Live](https://e-learning-platform-green.vercel.app)
+LMS with course creation, lecture uploads, enrollments, email notifications and an admin dashboard.
 
-### 🛠️ Tech Stack
+`React` `Node.js` `Express` `MongoDB` `Cloudinary` `Stripe`
 
-**Frontend**  
-React.js • TypeScript • React Native • JavaScript • HTML5 • CSS3 • Tailwind CSS • Zustand • DaisyUI
+### E-Commerce Store · [Code](https://github.com/MuhammadUzairAbbasi/ecommerce-fullstack-design.) · [Live](https://ecommerce-fullstack-frontend-gamma.vercel.app)
+Storefront built from a Figma design: product listing with filters, product details, cart, auth and an admin dashboard.
 
-**Backend**  
-Node.js • Express.js • REST APIs • JWT • Socket.IO • Gemini API
+`React` `Node.js` `MongoDB` `Zustand` `JWT`
 
-**Database & Dev Tools**  
-MongoDB • PostgreSQL • Git • GitHub • Postman • Railway • Vercel • Netlify
+### Admin Inventory & Orders Dashboard · [Code](https://github.com/MuhammadUzairAbbasi/Admin-Inventory-System) · [Live](https://admin-inventory-system.vercel.app)
+Technical assessment: inventory, orders and sales dashboard with image uploads and validation.
 
-**Languages & CS Core**  
-C • C++ • Python • SQL  
-Data Structures • Algorithms • Operating Systems • Software Engineering • AI • CV • Recommender Systems • DBMS • Computer Networks
+`React` `Node.js` `Express` `MongoDB` `Cloudinary`
 
----
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadUzairAbbasi&layout=compact&theme=react" />
-</p>
+### More
+- **[Career Recommendation System](https://github.com/MuhammadUzairAbbasi/Career-Recommendation-System)** — suggests career paths and learning roadmaps from a user's skills (React, Node.js, Python, Gemini API)
+- **Lung Cancer Detection (Final Year Project)** — CNN and Vision Transformer models for detecting lung cancer in CT scans
+- **Xademy** — academic LMS with media delivery and progress tracking (database course project)
 
 ---
 
-### 📫 Get in Touch
+## Tech
 
-- 📧 Email: muhammaduzair25k@gmail.com  
-- 🔗 LinkedIn: [muhammad-uzair-abbasi](https://www.linkedin.com/in/muhammad-uzair-abbasi-00054523a)  
-- 💼 Portfolio: Coming Soon
-
----
-
-> _“Building meaningful products through clean, scalable code and creative problem solving.”_
+**Frontend:** React · Next.js · TypeScript · Tailwind CSS · shadcn/ui · Zustand · Redux Toolkit · React Native / Expo
+**Backend:** Node.js · NestJS · Express · Fastify · REST · Socket.IO · JWT · BullMQ
+**Data:** PostgreSQL · Prisma · MongoDB · Redis
+**Tools & cloud:** Docker · Git · Vercel · Railway · Cloudinary · Postman
+**Also:** Python · C++ · SQL
