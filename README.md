@@ -100,7 +100,7 @@
       <a href="https://github.com/MuhammadUzairAbbasi/Career-Recommendation-System"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github" alt="Code" /></a>
     </td>
     <td width="50%" valign="top">
-      <h4>🫁 Lung Cancer Detection <sub>· Final Year Project</sub></h4>
+      <h4>🩺 Lung Cancer Detection <sub>· Final Year Project</sub></h4>
       <p>CNN and Vision Transformer models that detect lung cancer in CT scans.</p>
       <img src="https://skillicons.dev/icons?i=python,pytorch" height="28" alt="Python, PyTorch" />
     </td>
