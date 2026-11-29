@@ -61,8 +61,8 @@ Technical assessment: inventory, orders and sales dashboard with image uploads a
 
 ## Tech
 
-**Frontend:** React · Next.js · TypeScript · Tailwind CSS · shadcn/ui · Zustand · Redux Toolkit · React Native / Expo
-**Backend:** Node.js · NestJS · Express · Fastify · REST · Socket.IO · JWT · BullMQ
-**Data:** PostgreSQL · Prisma · MongoDB · Redis
-**Tools & cloud:** Docker · Git · Vercel · Railway · Cloudinary · Postman
-**Also:** Python · C++ · SQL
+- **Frontend:** React · Next.js · TypeScript · Tailwind CSS · shadcn/ui · Zustand · Redux Toolkit · React Native / Expo
+- **Backend:** Node.js · NestJS · Express · Fastify · REST · Socket.IO · JWT · BullMQ
+- **Data:** PostgreSQL · Prisma · MongoDB · Redis
+- **Tools & cloud:** Docker · Git · Vercel · Railway · Cloudinary · Postman
+- **Also:** Python · C++ · SQL
